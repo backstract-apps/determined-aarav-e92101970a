@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: determined-aarav-e92101970a-srv
+spec:
+  selector:
+    app: determined-aarav-e92101970a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
